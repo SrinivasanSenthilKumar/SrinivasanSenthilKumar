@@ -1,74 +1,23 @@
+# Srinivasan Senthilkumar
 
-<h1 align="center">Hi, I'm Srinivasan S 👋</h1>
+**Computer Science & Engineering · SASTRA Deemed to be University · Class of 2027**
 
-<h3 align="center">
-  CSE Undergraduate | Software Developer | AI Enthusiast
-</h3>
+I build web applications and Python tools. I’m especially interested in backend engineering and in making automated recommendations easy to check. In Callscope, for example, a sales agent can read the customer’s own words before deciding whether to use a suggested reply.
 
-<p align="center">
-  Building practical applications with Python, backend technologies,
-  and LLM-powered workflows.
-</p>
+[LinkedIn](https://www.linkedin.com/in/srinivasan-s1303) · [All repositories](https://github.com/SrinivasanSenthilKumar?tab=repositories)
 
-<p align="center">
-  <a href="https://github.com/SrinivasanSenthilKumar">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/srinivasan-s1303">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
+## Featured projects
 
----
+| Project | What you can try |
+| --- | --- |
+| [EduGuard](https://github.com/SrinivasanSenthilKumar/EduGuard) | Switch between teacher, student and parent roles to follow one assignment through revision and review. [Try the school demo with fictional data](https://srinivasansenthilkumar.github.io/eduguard/?v=2) |
+| [Pagecraft](https://github.com/SrinivasanSenthilKumar/Animation-DSL-Compiler) | Drag blocks onto a page, change their styles and export a standalone HTML file. [Preview the editor](https://github.com/SrinivasanSenthilKumar/Animation-DSL-Compiler/blob/main/docs/editor.jpg) |
+| [Callscope](https://github.com/SrinivasanSenthilKumar/Sales-call-analyzer) | Inspect a customer’s pricing concern alongside the detected intent, sentiment and draft reply. [See the sample analysis](https://github.com/SrinivasanSenthilKumar/Sales-call-analyzer/blob/main/docs/overview.jpg) |
+| [Uzhavan Cart](https://github.com/SrinivasanSenthilKumar/uzhavan-marketplace) | Compare produce by district in Tamil Nadu, list a harvest or request a bulk order. [Watch the 35-second tour](https://github.com/SrinivasanSenthilKumar/uzhavan-marketplace/blob/main/docs/tour.mp4) |
+| [Daily Scheduler](https://github.com/SrinivasanSenthilKumar/DailyScheduler) | Change a task’s deadline or estimated duration and see why the scheduler recommends starting one task before another. |
 
-## 🚀 About Me
+## Tools I use
 
-- 🎓 CSE undergraduate at SASTRA Deemed University
-- 💻 Interested in Software Engineering and Backend Development
-- 🤖 Exploring AI, LLM applications, and automation
-- 🧠 Practicing Data Structures and Algorithms
-- 🛠️ Focused on building useful, real-world projects
-
-## 🧰 Tech Stack
-
-**Languages:** Python, C++, JavaScript
-
-**Frontend:** React.js, HTML, CSS
-
-**Backend:** Node.js, Express.js, REST APIs
-
-**Databases:** SQL, MongoDB
-
-**Tools:** Git, GitHub, Streamlit
-
-**Concepts:** DSA, OOP, DBMS, Operating Systems, Computer Networks
-
-## 🌟 Featured Projects
-
-### 📊 Sales Call Analyzer
-- Converts audio recordings into text using Faster Whisper.
-- Uses an LLM workflow to extract structured insights.
-- Technologies: Python, LangChain, Ollama, Pydantic.
-
-[View Project](https://github.com/SrinivasanSenthilKumar/Sales-call-analyzer)
-
-### 🎬 Animation DSL Compiler
-- Explores a domain-specific language for time-based animation.
-- Demonstrates language design and compiler concepts.
-
-[View Project](https://github.com/SrinivasanSenthilKumar/Animation-DSL-Compiler)
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SrinivasanSenthilKumar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SrinivasanSenthilKumar&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-</p>
-
-## 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/srinivasan-s1303
-- GitHub: https://github.com/SrinivasanSenthilKumar
+- **Languages** — Python, JavaScript, C++, SQL
+- **Web development** — React, HTML, CSS, Node.js, Express, REST APIs
+- **Data and tooling** — MongoDB, Streamlit, Git, GitHub
